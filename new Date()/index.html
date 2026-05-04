@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kosmik Soat</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <canvas id="stars"></canvas>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <div class="scene">
+
+    <!-- Orbitlar -->
+    <div class="orbit orbit-1"><div class="planet p1"></div></div>
+    <div class="orbit orbit-2"><div class="planet p2"></div></div>
+    <div class="orbit orbit-3"><div class="planet p3"></div></div>
+
+    <!-- Asosiy soat -->
+    <div class="clock-card" id="clockCard">
+      <div class="glow-ring"></div>
+      <div class="date-line" id="dateLine"></div>
+      <h1 id="timeDisplay"></h1>
+      <div class="millis-bar">
+        <div class="millis-fill" id="millisFill"></div>
+      </div>
+      <div class="bottom-row">
+        <span class="label" id="dayName"></span>
+        <span class="label" id="timezone"></span>
+      </div>
+    </div>
+
+    <!-- Qo'shimcha info -->
+    <div class="info-chips">
+      <div class="chip" id="secChip">
+        <span class="chip-val" id="secVal">00</span>
+        <span class="chip-lbl">Soniya</span>
+      </div>
+      <div class="chip" id="minChip">
+        <span class="chip-val" id="minVal">00</span>
+        <span class="chip-lbl">Daqiqa</span>
+      </div>
+      <div class="chip" id="hrChip">
+        <span class="chip-val" id="hrVal">00</span>
+        <span class="chip-lbl">Soat</span>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
